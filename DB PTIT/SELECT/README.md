@@ -13,5 +13,6 @@
 | [SQL110](<Những khóa học nào có tên bắt đầu bằng Introduction.md>) | [Những khóa học nào có tên bắt đầu bằng Introduction](<Những khóa học nào có tên bắt đầu bằng Introduction.md>) |
 | [SQL111](<Sửa tiêu đề gõ sai.md>) | [Sửa tiêu đề gõ sai](<Sửa tiêu đề gõ sai.md>) |
 | [SQL112](<Hiển thị tên khóa học và độ dài của nó.md>) | [Hiển thị tên khóa học và độ dài của nó](<Hiển thị tên khóa học và độ dài của nó.md>) |
+| [SQL114](<Những instructors nào bắt đầu dạy trước 1990.md>) | [Những instructors nào bắt đầu dạy trước 1990](<Những instructors nào bắt đầu dạy trước 1990.md>) |
 | [SQL132](<Làm quen với LearnSQL.md>) | [Làm quen với LearnSQL](<Làm quen với LearnSQL.md>) |
 
