@@ -18,5 +18,7 @@
 | [SQL132](<Làm quen với LearnSQL.md>) | [Làm quen với LearnSQL](<Làm quen với LearnSQL.md>) |
 | [DEMO-001](<Liệt kê sản phẩm.md>) | [Liệt kê sản phẩm](<Liệt kê sản phẩm.md>) |
 | [DEMO-028](<Supplier cung cấp nhiều sản phẩm Electronics.md>) | [Supplier cung cấp nhiều sản phẩm Electronics](<Supplier cung cấp nhiều sản phẩm Electronics.md>) |
+| [DEMO-035](<Tổng doanh thu theo thành phố từ 2 kênh bán hàng.md>) | [Tổng doanh thu theo thành phố từ 2 kênh bán hàng](<Tổng doanh thu theo thành phố từ 2 kênh bán hàng.md>) |
+
 
 
