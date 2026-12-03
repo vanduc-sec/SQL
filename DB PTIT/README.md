@@ -1,4 +1,6 @@
 # DB PTIT
 
 1. [SELECT](./SELECT/README.md)
+2. [CREATE](./CREATE/README.md)
+
 
