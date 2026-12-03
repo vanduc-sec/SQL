@@ -19,6 +19,7 @@
 | [DEMO-001](<Liệt kê sản phẩm.md>) | [Liệt kê sản phẩm](<Liệt kê sản phẩm.md>) |
 | [DEMO-028](<Supplier cung cấp nhiều sản phẩm Electronics.md>) | [Supplier cung cấp nhiều sản phẩm Electronics](<Supplier cung cấp nhiều sản phẩm Electronics.md>) |
 | [DEMO-035](<Tổng doanh thu theo thành phố từ 2 kênh bán hàng.md>) | [Tổng doanh thu theo thành phố từ 2 kênh bán hàng](<Tổng doanh thu theo thành phố từ 2 kênh bán hàng.md>) |
+| [DEMO-036](<Khách hàng chi tiêu cao trong cả năm 2023 và 2024.md>) | [Khách hàng chi tiêu cao trong cả năm 2023 và 2024](<Khách hàng chi tiêu cao trong cả năm 2023 và 2024.md>) |
 
 
 
