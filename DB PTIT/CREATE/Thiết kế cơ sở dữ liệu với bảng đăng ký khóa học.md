@@ -36,5 +36,5 @@ create table Enrollments(
   enrollment_date date,
   foreign key (student_id) references Students(student_id),
   foreign key (course_id) references Courses(course_id)
-)
+);
 ```
