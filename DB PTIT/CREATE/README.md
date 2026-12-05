@@ -3,6 +3,7 @@
 | --- | --- |
 | [SQL109](<Quản lý product.md>) | [Quản lý product](<Quản lý product.md>) |
 | [SQL118](<Thiết kế cơ sở dữ liệu với bảng đăng ký khóa học.md>) | [Thiết kế cơ sở dữ liệu với bảng đăng ký khóa học](<Thiết kế cơ sở dữ liệu với bảng đăng ký khóa học.md>) |
+| [DEMO-011](<Tạo bảng hệ thống quản lý đăng ký học phần.md>) | [Tạo bảng hệ thống quản lý đăng ký học phần](<Tạo bảng hệ thống quản lý đăng ký học phần.md>) |
 
 
 
