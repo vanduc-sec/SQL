@@ -34,5 +34,5 @@ create table SUPPLY(
   primary key(SID,PID),
   foreign key (SID) references SUPPLIER(SID),
   foreign key (PID) references PART(PID)
-)
+);
 ```
